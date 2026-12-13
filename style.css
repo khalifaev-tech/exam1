@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    width: 100%;
+    height: 72px;
+    background-color: white;
+}
+
+.container {
+    width: 1200px;
+    max-width: calc(100% - 40px);
+    margin: 0 auto;
+}
+
+.box {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 105px;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #424551;
+}
+
+.right {
+    display: flex;
+    gap: 30px;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.contact p {
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+.contenerok{
+    
+    max-width: 1400px;
+    margin: auto;
+}
+.img{
+    width: 100%;
+    object-fit: cover;
+}
+.in{
+    margin: auto;
+    position:relative;
+color:white;
+bottom: 400px;
+left: 200px;
+
+}
+.p{
+    line-height:1.5 ;
+}
+.button{
+padding: 12px 30px;
+background-color: #666C73;
+border: none;
+border: 1px solid white;
+color: white;
+}
+.h1{
+ font-size: 25px; 
+ line-height: 1.6;  
+}
+.logot{
+  line-height: 1.2;  
+  font-size: 25px; 
+}
+.buttonn{
+padding: 12px 30px;
+background-color: red;
+border: none;
+margin-bottom: 100px;
+color: white;
+}
+.rei{
+    color: red;
+}
